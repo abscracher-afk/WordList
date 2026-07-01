@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;650;700&family=Georgia&family=Courier+New&display=swap');
+@import "tailwindcss";
+
+/* Document Custom Font Alignments */
+.font-sans-processor {
+  font-family: "Inter", -apple-system, sans-serif !important;
+}
+
+.font-grotesk-processor {
+  font-family: "Space Grotesk", sans-serif !important;
+}
+
+.font-mono-processor {
+  font-family: "JetBrains Mono", monospace !important;
+}
+
+/* Custom Theming Overrides */
+.theme-sepia {
+  background-color: #FDF6E3 !important;
+  color: #586E75 !important;
+}
+.theme-sepia #word-paper-canvas, .theme-sepia #builder-panel-container, .theme-sepia #list-explorer-sidebar {
+  background-color: #F4ECD5 !important;
+  color: #586E75 !important;
+  border-color: #E2D7BC !important;
+}
+.theme-sepia input, .theme-sepia textarea, .theme-sepia select {
+  background-color: #EFE6CD !important;
+  color: #475B62 !important;
+  border-color: #E2D7BC !important;
+}
+
+.theme-forest {
+  background-color: #F1F4F1 !important;
+  color: #1E291B !important;
+}
+.theme-forest #word-paper-canvas, .theme-forest #builder-panel-container, .theme-forest #list-explorer-sidebar {
+  background-color: #E5ECE4 !important;
+  color: #1E291B !important;
+  border-color: #CEDACE !important;
+}
+.theme-forest input, .theme-forest textarea, .theme-forest select {
+  background-color: #DCE5DB !important;
+  color: #121E0F !important;
+  border-color: #CEDACE !important;
+}
+
+.theme-nord {
+  background-color: #ECEFF4 !important;
+  color: #2E3440 !important;
+}
+.theme-nord #word-paper-canvas, .theme-nord #builder-panel-container, .theme-nord #list-explorer-sidebar {
+  background-color: #E5E9F0 !important;
+  color: #2E3440 !important;
+  border-color: #D8DEE9 !important;
+}
+.theme-nord input, .theme-nord textarea, .theme-nord select {
+  background-color: #D8DEE9 !important;
+  color: #2E3440 !important;
+  border-color: #C0C5CE !important;
+}
+
+.theme-cosmic {
+  background-color: #0A0E17 !important;
+  color: #94A3B8 !important;
+}
+.theme-cosmic #word-paper-canvas, .theme-cosmic #builder-panel-container, .theme-cosmic #list-explorer-sidebar {
+  background-color: #0F172A !important;
+  color: #E2E8F0 !important;
+  border-color: #334155 !important;
+}
+.theme-cosmic input, .theme-cosmic textarea, .theme-cosmic select {
+  background-color: #1E293B !important;
+  color: #F1F5F9 !important;
+  border-color: #334155 !important;
+}
+
+/* Custom CSS Scrollbar defaults */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 100, 100, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 100, 100, 0.4);
+}

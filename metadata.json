@@ -1,0 +1,6 @@
+{
+  "name": "Document List Processor",
+  "description": "A powerful Word-style document list processor combining rich document editing with builder tools, nested lists, categories, version history, backups, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
